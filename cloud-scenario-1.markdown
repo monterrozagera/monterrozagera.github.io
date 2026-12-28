@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Misconfigured S3 Bucket Exposes Sensitive Data
 permalink: /cloud-sec1.html
 ---

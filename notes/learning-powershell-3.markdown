@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Learning Powershell 3
 permalink: /learning-powershell-3.html
 ---

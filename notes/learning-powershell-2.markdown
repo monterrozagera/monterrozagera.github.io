@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Learning Powershell 2
 permalink: /learning-powershell-2.html
 ---
@@ -210,4 +211,4 @@ Invoke-Command -ComputerName "Server01" -ScriptBlock {
 }
 ```
 
-Check part 3 of my Powershell notes [here](./learning-powershell-3.markdown).
+Check part 3 of my Powershell notes [here]({% link notes/learning-powershell-3.markdown %}).

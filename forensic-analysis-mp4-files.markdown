@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Forensic Analysis of MP4 Files
 permalink: /forensic-analysis-mp4.html
 ---

@@ -1,9 +1,10 @@
 ---
+layout: article
 title: AWS Intrusion via Compromised CI/CD Pipeline
 permalink: /cloud-sec3.html
 ---
 
-## Cloud Security Incident: AWS Cloud Intrusion via Compromised CI/CD Pipeline
+# Cloud Security Incident: AWS Cloud Intrusion via Compromised CI/CD Pipeline
 
 ## Scenario Overview
 

@@ -1,4 +1,5 @@
 ---
+layout: article
 title: High CPU Usage Due to a Runaway Process on Multiple Windows Servers
 permalink: /win-admin-1.html
 ---

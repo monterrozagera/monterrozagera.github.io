@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Learning Powershell 1
 permalink: /learning-powershell-1.html
 ---
@@ -195,4 +196,4 @@ Use `-WhatIf` to preview commands without making changes:
 Remove-Item C:\Temp\* -WhatIf
 ```
 
-Check part 2 of my Powershell notes [here](./learning-powershell-2.markdown).
+Check part 2 of my Powershell notes [here]({% link notes/learning-powershell-2.markdown %}).

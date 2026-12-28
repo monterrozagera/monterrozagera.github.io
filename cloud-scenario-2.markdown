@@ -1,4 +1,5 @@
 ---
+layout: article
 title: IAM Privilege Escalation Across AWS Accounts
 permalink: /cloud-sec2.html
 ---

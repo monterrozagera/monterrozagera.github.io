@@ -1,0 +1,125 @@
+---
+layout: home
+title: Gerardo Monterroza | SRE & DevSecOps Consultant
+description: Senior Site Reliability Engineer and DevSecOps consultant. Resilient, security-first cloud infrastructure, with a background in malware research.
+---
+<section class="hero">
+  <div>
+    <h1>Resilient, <span class="nowrap">security-first</span> cloud infrastructure.</h1>
+    <p class="lede">I’m Gerardo A. Monterroza, a senior site reliability engineer and DevSecOps consultant. With a background in malware research and a degree in Cybersecurity (WGU), I help organizations ship quickly without giving up stability or security.</p>
+    <p class="actions">
+      <a class="button" href="mailto:monterrozagerardo@icloud.com">Email me</a>
+      <a href="#writing">Read the case studies</a>
+    </p>
+  </div>
+  <figure class="decode">
+    <div class="before">
+      <h2>Obfuscated</h2>
+      <pre><code>(function(_0xabc1){
+  var _0x1c2d=["log",
+    "Hello\x20World!"];
+  console[_0x1c2d[0]](
+    _0x1c2d[1]);
+})();</code></pre>
+    </div>
+    <div class="after">
+      <h2>Decoded</h2>
+      <pre><code id="decoded" aria-label='console.log("Hello World!");'>console.log("Hello World!");</code></pre>
+    </div>
+    <figcaption>From <a href="{% link deobufscating-javascript1.markdown %}">Deobfuscating JavaScript, chapter 1</a></figcaption>
+  </figure>
+</section>
+
+<section class="row" id="expertise">
+  <h2>Expertise</h2>
+  <div>
+    <dl class="services">
+      <div>
+        <dt>SRE and observability</dt>
+        <dd>SLO-based monitoring and automated incident response.</dd>
+      </div>
+      <div>
+        <dt>DevSecOps</dt>
+        <dd>Automated HIPAA and SOC 2 compliance, and security gates in CI/CD.</dd>
+      </div>
+      <div>
+        <dt>Infrastructure as code</dt>
+        <dd>Scalable, zero-drift environments with Terraform and Ansible.</dd>
+      </div>
+    </dl>
+    <p class="tools">Working with Python, Rust, Kubernetes, Terraform, Ansible and AWS.</p>
+  </div>
+</section>
+
+<section class="row" id="writing">
+  <h2>Writing</h2>
+  <div>
+    <h3>Reliability and infrastructure automation</h3>
+    <ul class="entries">
+      <li><a href="{% link ad-fs.markdown %}">High-availability AD FS infrastructure</a><p>Multi-region deployment using Windows, Ansible, Terraform and AWS.</p></li>
+      <li><a href="{% link win-admin-1.markdown %}">Incident response: runaway processes on Windows Server</a><p>Troubleshooting high CPU usage with PowerShell and CloudWatch.</p></li>
+      <li><a href="{% link automating-aws-ami.markdown %}">Automating infrastructure, part 1</a><p>Scalable AWS AMI baking with Ansible.</p></li>
+      <li><a href="{% link automating-aws2.markdown %}">Automating infrastructure, part 2</a><p>Full-stack automation with Ansible, Packer and Terraform on AWS.</p></li>
+    </ul>
+
+    <h3>Cloud security and incident response</h3>
+    <ul class="entries">
+      <li><a href="{% link cloud-scenario-3.markdown %}">Cloud intrusion via a CI/CD pipeline</a><p>Post-mortem of a compromised deployment pipeline.</p></li>
+      <li><a href="{% link cloud-scenario-2.markdown %}">IAM privilege escalation</a><p>Analysis of a cross-account vulnerability and its remediation.</p></li>
+      <li><a href="{% link cloud-scenario-1.markdown %}">S3 data exposure incident</a><p>Root cause analysis and hardening of misconfigured storage.</p></li>
+      <li><a href="{% link cloud-security-secure-lambda-functions.markdown %}">Securing Lambda functions</a><p>Least-privilege security for serverless architectures.</p></li>
+    </ul>
+
+    <h3>Malware analysis and forensics</h3>
+    <ul class="entries">
+      <li><a href="{% link deobufscating-javascript1.markdown %}">Deobfuscating JavaScript, chapter 1</a><p>Identifying malicious indicators in web-based attacks.</p></li>
+      <li><a href="{% link forensic-analysis-mp4-files.markdown %}">Forensic analysis of MP4 files</a><p>Custom Rust tooling (<code>rmp4_meta</code>) for digital investigations.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="row" id="projects">
+  <h2>Projects</h2>
+  <ul class="entries">
+    <li><a href="https://github.com/monterrozagera/JSDeFr">JSDeFr</a><p>A JavaScript deobfuscation framework that automates malware research.</p></li>
+    <li><a href="https://github.com/monterrozagera/rmp4_meta">rmp4_meta</a><p>A memory-safe Rust command-line tool that extracts metadata from MP4 video for forensic triage.</p></li>
+    <li><a href="https://github.com/monterrozagera/aws-pyscripts">aws-pyscripts</a><p>Python tools to evaluate, audit and harden AWS infrastructure.</p></li>
+  </ul>
+</section>
+
+<section class="row" id="notes">
+  <h2>Notes</h2>
+  <dl class="notes">
+    <div><dt>Infrastructure</dt><dd><a href="{% link notes/learning-terraform.markdown %}">Terraform</a> <a href="https://github.com/monterrozagera/Learning-DevOps/blob/master/Learning%20Ansible.md">Ansible</a> <a href="https://github.com/monterrozagera/Learning-DevOps/blob/master/Learning%20Docker.md">Docker</a></dd></div>
+    <div><dt>Configuration</dt><dd><a href="https://github.com/monterrozagera/Learning-DevOps/blob/master/Learning%20Puppet.md">Puppet</a> <a href="https://github.com/monterrozagera/Learning-DevOps/blob/master/Learning%20Chef.md">Chef</a></dd></div>
+    <div><dt>PowerShell</dt><dd><a href="{% link notes/learning-powershell-1.markdown %}">Part 1</a> <a href="{% link notes/learning-powershell-2.markdown %}">Part 2</a> <a href="{% link notes/learning-powershell-3.markdown %}">Part 3</a></dd></div>
+  </dl>
+</section>
+
+<section class="row" id="contact">
+  <h2>Contact</h2>
+  <div>
+    <p class="lede">I’m available for independent SRE consulting and remote DevSecOps contracts with US-based organizations.</p>
+    <dl class="notes">
+      <div><dt>Email</dt><dd><a href="mailto:monterrozagerardo@icloud.com">monterrozagerardo@icloud.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/gerardo-monterroza-8208aa192">gerardo-monterroza</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/monterrozagera">monterrozagera</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var el = document.getElementById("decoded");
+    if (!el || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var text = el.textContent, hex = "0123456789abcdef_x[]", start = null, duration = 1400;
+    function frame(now) {
+      if (start === null) start = now;
+      var done = Math.floor((now - start) / duration * text.length), out = text.slice(0, done);
+      for (var i = done; i < text.length; i++) out += hex[Math.floor(Math.random() * hex.length)];
+      el.textContent = out;
+      if (done < text.length) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+</script>

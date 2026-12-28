@@ -1,6 +1,7 @@
 ---
+layout: article
 title: Immutable Infrastructure with Ansible, Packer & Terraform on AWS
-permalink: /automating-ansible-aws-ami.html
+permalink: /automating-ansible-packer-terraform.html
 ---
 
 # Immutable Infrastructure with Ansible, Packer & Terraform on AWS

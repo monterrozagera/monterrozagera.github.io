@@ -1,7 +1,10 @@
 ---
+layout: article
 title: Secure Lambda Functions
 permalink: /cloud-sec-lambda.html
 ---
+
+# Securing AWS Lambda Functions
 
 ## Key Lambda Security Principles
 

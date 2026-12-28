@@ -1,9 +1,10 @@
 ---
+layout: article
 title: Learning Terraform
 permalink: /learning-terraform.html
 ---
 
-## Learning Terraform
+# Learning Terraform
 
 Terraform is an **Infrastructure as Code (IaC)** tool designed to help **provision, manage, and version cloud infrastructure** using declarative configuration files.
 
