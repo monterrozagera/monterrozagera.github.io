@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Identifying Malicious Behavior
 permalink: /deobufscating-javascript1.html
 ---

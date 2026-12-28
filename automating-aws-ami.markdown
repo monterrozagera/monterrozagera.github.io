@@ -1,4 +1,5 @@
 ---
+layout: article
 title: Automating with Ansible and AWS AMI Baking
 permalink: /automating-ansible-aws-ami.html
 ---
@@ -59,7 +60,7 @@ aws-ami-baking/
   },
   "builders": [{
     "type": "amazon-ebs",
-    "region": "{{user `aws_region`}}",
+    "region": "{% raw %}{{user `aws_region`}}{% endraw %}",
     "source_ami_filter": {
       "filters": {
         "virtualization-type": "hvm",
@@ -71,7 +72,7 @@ aws-ami-baking/
     },
     "instance_type": "t2.micro",
     "ssh_username": "ubuntu",
-    "ami_name": "secure-ami-{{timestamp}}"
+    "ami_name": "secure-ami-{% raw %}{{timestamp}}{% endraw %}"
   }],
   "provisioners": [{
     "type": "ansible",

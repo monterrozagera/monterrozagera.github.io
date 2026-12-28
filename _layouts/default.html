@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ page.title | escape }}{% else %}{{ page.title | default: "Page" | escape }} | Gerardo Monterroza{% endif %}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="{{ '/' | relative_url }}">Gerardo Monterroza</a>
+      <nav aria-label="Main">
+        <a href="{{ '/#writing' | relative_url }}">Writing</a>
+        <a href="{{ '/#projects' | relative_url }}">Projects</a>
+        <a href="{{ '/#notes' | relative_url }}">Notes</a>
+        <a href="{{ '/#contact' | relative_url }}">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Gerardo A. Monterroza</span>
+      <a href="https://github.com/monterrozagera">GitHub</a>
+      <a href="https://www.linkedin.com/in/gerardo-monterroza-8208aa192">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>

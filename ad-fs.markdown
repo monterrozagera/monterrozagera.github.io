@@ -1,4 +1,5 @@
 ---
+layout: article
 title: High-Availability Active Directory Federation Services
 permalink: /ad-fs.html
 ---
